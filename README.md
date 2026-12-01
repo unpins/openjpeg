@@ -73,7 +73,6 @@ The [Releases](https://github.com/unpins/openjpeg/releases) page has standalone 
 - The build checks itself: it encodes a small image and reads it back through
   PPM, PNG, TIFF, BMP and TGA, and fails unless the pixels come back unchanged.
   That runs wherever the build machine can execute what it just built.
-- **Windows** is built with mingw.
 - **Tests:** OpenJPEG's conformance suite (the 1534 tests nixpkgs runs) runs on
   native builds (0 failures under static-musl) and is
   skipped on cross targets the build host can't execute.
